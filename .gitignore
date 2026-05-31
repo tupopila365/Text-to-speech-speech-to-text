@@ -1,0 +1,28 @@
+# Data (keep local, don't commit large audio)
+data/raw/
+data/processed/
+data/hf/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Google credentials
+credentials.json
+token.json
+service_account.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports (regenerate locally)
+reports/

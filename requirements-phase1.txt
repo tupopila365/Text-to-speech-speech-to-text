@@ -1,0 +1,17 @@
+# Phase 1 only — data cleanup (no PyTorch; saves ~2GB+ disk space)
+soundfile>=0.12.1
+librosa>=0.10.1
+imageio-ffmpeg>=0.5.1
+pydub>=0.25.1
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+tqdm>=4.66.0
+pyyaml>=6.0.1
+gdown>=5.0.0
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.1.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+datasets>=2.16.0

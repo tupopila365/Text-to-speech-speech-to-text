@@ -1,0 +1,42 @@
+# Namibian languages for this project
+google_drive:
+  folder_id: 1Jn4ucRMqL4Eaqw496hxJMENcBtKcwC7E
+  url: https://drive.google.com/drive/folders/1Jn4ucRMqL4Eaqw496hxJMENcBtKcwC7E
+  subfolders:
+    oshiwambo_clean: clean audio 4 Oshiwambo
+    oshiwambo: Oshiwambo
+    silozi: Silozi
+    thimbukushu: Thimbukushu
+
+languages:
+  oshiwambo:
+    code: ng
+    hf_code: ng
+    jw_org_codes: ["ngu", "ndo"]  # Oshindonga, Oshikwanyama variants on jw.org
+    target_hours: 4
+    speakers: []
+
+  silozi:
+    code: loz
+    hf_code: loz
+    jw_org_codes: ["loz"]
+    target_hours: 4
+    speakers: []
+
+  thimbukushu:
+    code: tku
+    hf_code: tku
+    jw_org_codes: []  # may not be on jw.org — use local recordings
+    target_hours: 4
+    speakers: []
+
+# Audio standards for Whisper / Piper training
+audio:
+  sample_rate: 16000
+  channels: 1
+  format: wav
+  bit_depth: 16
+  max_duration_sec: 30      # split longer clips for ASR
+  min_duration_sec: 1.0
+  min_snr_db: 15            # quality gate (approximate)
+  max_silence_ratio: 0.4    # reject if >40% silence
